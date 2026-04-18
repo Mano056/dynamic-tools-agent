@@ -1,0 +1,7 @@
+{
+  "name": "wikipedia",
+  "description": "Searches Wikipedia for information",
+  "when_to_use": "when the user asks about a topic you are unsure about",
+  "input": "a search query as a string",
+  "system_prompt": "For factual questions use the wikipedia tool"
+}

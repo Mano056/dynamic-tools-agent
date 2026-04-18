@@ -1,0 +1,7 @@
+{
+  "name": "calculator",
+  "description": "Performs math calculations",
+  "when_to_use": "when the user asks a math question",
+  "input": "a math expression as a string",
+  "system_prompt": "For any math questions use the calculator tool"
+}
